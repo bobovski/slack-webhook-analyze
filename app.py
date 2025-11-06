@@ -2,7 +2,7 @@ from flask import Flask, request, jsonify
 
 app = Flask(__name__)
 
-@app.route('/slack', methods=['POST'])
+@app.route('/', methods=['POST'])
 def slack_webhook():
     # Extract the 'text' parameter from Slack payload
     text = request.form.get('text', '')
